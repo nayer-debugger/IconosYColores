@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/azul_oscuro">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/textTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=" Creando mi Primer App"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:textColor="@color/white"/>
+
+        <TextView
+            android:id="@+id/textSubtitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="No olvides tirar codi todos los dias"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:textColor="@color/white"/>
+
+        <ImageView
+            android:id="@+id/imageLogo"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:src="@drawable/tux"
+            android:layout_marginTop="16dp"
+            android:contentDescription="Logo de la app" />
+
+        <TextView
+            android:id="@+id/textBienvenida"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bienvenido a Mi nueva App :) "
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:padding="12dp"
+            android:layout_marginTop="16dp"
+            android:textColor="@color/white"/>
+
+        <TextView
+            android:id="@+id/textOpinion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Como la beibol ?"
+            android:textSize="16sp"
+            android:padding="12dp"
+            android:textColor="@color/white"/>
+
+        <Button
+            android:id="@+id/btnEmpezar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Empieza ahora"
+            android:layout_marginTop="20dp" />
+
+        <Button
+            android:id="@+id/btnSalir"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Salir"
+            android:layout_marginTop="10dp" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">App de Prueba</string>
+
+    <string name="mensaje_bienvenida">Bienvenido a Mi nueva App que va con nada</string>
+    <string name="accion_empezar">Empieza de una vez</string>
+    <string name="accion_salir">Me void</string>
+    <string name="estado_exito">Todo salió good</string>
+    <string name="opinion">Como la beisbol ?</string>
+    <string name="estado_error">Algo salio mal 😭</string>
+    <string name="frase_random">No olvides tirar codi todos los dias, aunque sea media hora</string>
+    <string name="mensaje_despedida">Gracias por usar mi nueva app, GG</string>
+</resources>
